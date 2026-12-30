@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 846 124" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img"><title>Question, model picks a tool, SQL Server computes, model writes the answer, every number is checked, operator sees the answer</title>
+<defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L8 4L0 8z" fill="#9198a1"/></marker></defs>
+<rect x="1.0" y="14" width="120" height="58" rx="8" fill="#151b23" stroke="#3d444d" stroke-width="1"/>
+<text x="61.0" y="48" text-anchor="middle" font-size="14" font-weight="600" fill="#f0f6fc">Question</text>
+<path d="M124.0 43.0H142.6" stroke="#9198a1" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="145.6" y="14" width="120" height="58" rx="8" fill="#151b23" stroke="#3d444d" stroke-width="1"/>
+<text x="205.6" y="40" text-anchor="middle" font-size="14" font-weight="600" fill="#f0f6fc">Model</text>
+<text x="205.6" y="58" text-anchor="middle" font-size="12" fill="#9198a1">picks a tool</text>
+<path d="M268.6 43.0H287.2" stroke="#9198a1" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="290.2" y="14" width="120" height="58" rx="8" fill="#151b23" stroke="#338ced" stroke-width="2"/>
+<text x="350.2" y="40" text-anchor="middle" font-size="14" font-weight="600" fill="#f0f6fc">SQL Server</text>
+<text x="350.2" y="58" text-anchor="middle" font-size="12" fill="#9198a1">computes</text>
+<path d="M413.2 43.0H431.8" stroke="#9198a1" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="434.8" y="14" width="120" height="58" rx="8" fill="#151b23" stroke="#3d444d" stroke-width="1"/>
+<text x="494.8" y="40" text-anchor="middle" font-size="14" font-weight="600" fill="#f0f6fc">Model</text>
+<text x="494.8" y="58" text-anchor="middle" font-size="12" fill="#9198a1">writes the answer</text>
+<path d="M557.8 43.0H576.4" stroke="#9198a1" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="579.4" y="14" width="120" height="58" rx="8" fill="#151b23" stroke="#338ced" stroke-width="2"/>
+<text x="639.4" y="40" text-anchor="middle" font-size="14" font-weight="600" fill="#f0f6fc">Check</text>
+<text x="639.4" y="58" text-anchor="middle" font-size="12" fill="#9198a1">every number</text>
+<path d="M702.4 43.0H721.0" stroke="#9198a1" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="724.0" y="14" width="120" height="58" rx="8" fill="#151b23" stroke="#3d444d" stroke-width="1"/>
+<text x="784.0" y="40" text-anchor="middle" font-size="14" font-weight="600" fill="#f0f6fc">Operator</text>
+<text x="784.0" y="58" text-anchor="middle" font-size="12" fill="#9198a1">sees the answer</text>
+<path d="M639.4 75V98H494.8V76" fill="none" stroke="#9198a1" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="567.1" y="116" text-anchor="middle" font-size="12" fill="#9198a1">not in the data: one retry</text></svg>
